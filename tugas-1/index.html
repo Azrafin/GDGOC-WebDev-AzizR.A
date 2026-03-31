@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kodemic 2026 | Upgrade Skill IT-mu</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav id="navbar" class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Kode<span>mic</span>.</a>
+            <div class="nav-actions">
+                <!-- <button id="btn-connect" class="btn btn-outline">
+                    <i class="ph ph-folder-notch-open"></i> Hubungkan File
+                </button> -->
+                <a href="#register" class="btn btn-primary nav-cta">Daftar</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-bg-shapes"></div>
+        <div class="container hero-content reveal">
+            <span class="badge">🚀 Pendaftaran Batch 2026 Dibuka</span>
+            <h1 class="hero-title">Upgrade Skillmu di <span class="text-gradient">Kodemic 2026</span></h1>
+            <p class="hero-desc">Bootcamp intensif yang dirancang untuk membantumu menguasai Web Development, AI, dan Data Science. Belajar langsung dari praktisi industri dengan kurikulum berbasis proyek nyata.</p>
+            <div class="hero-buttons">
+                <a href="#register" class="btn btn-primary btn-lg">Daftar Sekarang <i class="ph ph-arrow-right"></i></a>
+                <a href="#about" class="btn btn-secondary btn-lg">Pelajari Lebih Lanjut</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Kenapa Memilih Kodemic?</h2>
+                <p>Kami memberikan lebih dari sekadar teori. Ekosistem belajar kami didesain untuk mencetak talenta digital siap kerja dari tingkat pemula hingga mahir.</p>
+            </div>
+            
+            <div class="grid-cards">
+                <div class="card reveal">
+                    <div class="card-icon"><i class="ph ph-chalkboard-teacher"></i></div>
+                    <h3>Mentoring 1-on-1</h3>
+                    <p>Dapatkan sesi bimbingan eksklusif dengan Senior Engineer dari berbagai tech startup ternama.</p>
+                </div>
+                <div class="card reveal" style="transition-delay: 100ms;">
+                    <div class="card-icon"><i class="ph ph-certificate"></i></div>
+                    <h3>Sertifikasi Industri</h3>
+                    <p>Lulusan akan mendapatkan sertifikat keahlian yang diakui oleh mitra perusahaan kami.</p>
+                </div>
+                <div class="card reveal" style="transition-delay: 200ms;">
+                    <div class="card-icon"><i class="ph ph-rocket-launch"></i></div>
+                    <h3>Karir & Penyaluran</h3>
+                    <p>Akses langsung ke hiring partner kami untuk kesempatan magang dan kerja full-time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="program section bg-light" id="program">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Program & Materi</h2>
+                <p>Kurikulum komprehensif yang selalu diperbarui mengikuti tren teknologi industri terkini.</p>
+            </div>
+
+            <div class="grid-cards program-grid">
+                <div class="program-card reveal">
+                    <i class="ph ph-code text-gradient"></i>
+                    <h3>Dasar Pemrograman</h3>
+                    <p>Algoritma, struktur data, dan fundamental logika coding (Python & JavaScript).</p>
+                </div>
+                <div class="program-card reveal" style="transition-delay: 100ms;">
+                    <i class="ph ph-browsers text-gradient"></i>
+                    <h3>Web Development</h3>
+                    <p>Membangun web modern dari nol. React, Node.js, API Integration, dan arsitektur frontend.</p>
+                </div>
+                <div class="program-card reveal" style="transition-delay: 200ms;">
+                    <i class="ph ph-brain text-gradient"></i>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Implementasi model AI, Data Processing, dan Computer Vision untuk pemecahan masalah.</p>
+                </div>
+                <div class="program-card reveal" style="transition-delay: 300ms;">
+                    <i class="ph ph-projector-screen-chart text-gradient"></i>
+                    <h3>Project Based Learning</h3>
+                    <p>Simulasi lingkungan kerja tim untuk membangun MVP produk aplikasi secara end-to-end.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="register-section section" id="register">
+        <div class="container">
+            <div class="register-wrapper reveal">
+                <!-- <div class="register-info">
+                    <h2>Siap Memulai Perjalanan Karirmu?</h2>
+                    <p>Ambil langkah pertamamu hari ini. Hubungkan file sistem untuk menyimpan data secara lokal, lalu isi form di samping.</p>
+                    
+                    <!-- <div class="status-box" id="connection-status">
+                        <i class="ph ph-warning-circle text-warning"></i>
+                        <span>Sistem belum terhubung ke file penyimpanan (CSV). Klik tombol "Hubungkan File" di navigasi atas.</span>
+                    </div> -->
+                <!-- </div> -->
+
+                <div class="register-form-container glass-panel">
+                    <form id="registration-form" class="form">
+                        <div class="form-group">
+                            <label for="fullname">Nama Lengkap</label>
+                            <input type="text" id="fullname" placeholder="Cth: John Doe" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Alamat Email</label>
+                            <input type="email" id="email" placeholder="Cth: john@example.com" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="level">Level Skill</label>
+                                <select id="level" required>
+                                    <option value="" disabled selected>Pilih Level</option>
+                                    <option value="Beginner">Beginner (Pemula)</option>
+                                    <option value="Intermediate">Intermediate (Menengah)</option>
+                                    <option value="Advanced">Advanced (Mahir)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="category">Asal Kalangan</label>
+                                <select id="category" required>
+                                    <option value="" disabled selected>Pilih Kalangan</option>
+                                    <option value="Pelajar">Pelajar / Mahasiswa</option>
+                                    <option value="Pekerja">Pekerja</option>
+                                    <option value="Umum">Umum</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" id="submit-btn" class="btn btn-primary btn-submit" disabled>
+                            <i class="ph ph-paper-plane-right"></i> Daftar Sekarang
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Kodemic. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
